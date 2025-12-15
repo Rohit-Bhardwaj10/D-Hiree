@@ -1,0 +1,9 @@
+{
+    "network": "localhost",
+    "companyRegistry": "",
+    "jobPortal": "",
+    "applicationManager": "",
+    "paymentEscrow": "",
+    "deployedAt": "",
+    "note": "This file will be auto-generated after running 'npm run deploy:local'"
+}

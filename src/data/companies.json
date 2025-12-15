@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Aura Technologies",
+    "path": "/companies/tech_logo_1.png",
+    "id": 1
+  },
+  {
+    "name": "CloudCode",
+    "path": "/companies/tech_logo_2.png",
+    "id": 2
+  },
+  {
+    "name": "Sylvan Circuits",
+    "path": "/companies/tech_logo_3.png",
+    "id": 3
+  },
+  {
+    "name": "HexaData",
+    "path": "/companies/tech_logo_4.png",
+    "id": 4
+  },
+  {
+    "name": "Meta",
+    "path": "/companies/tech_logo_1.png",
+    "id": 5
+  },
+  {
+    "name": "Microsoft",
+    "path": "/companies/tech_logo_2.png",
+    "id": 6
+  },
+  {
+    "name": "Netflix",
+    "path": "/companies/tech_logo_3.png",
+    "id": 7
+  },
+  {
+    "name": "Uber",
+    "path": "/companies/tech_logo_4.png",
+    "id": 8
+  }
+]

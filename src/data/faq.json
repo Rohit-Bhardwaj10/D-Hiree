@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What is Hiree?",
+    "answer": "Hiree is a platform that connects daily and weekly wage workers with employers who need temporary help. It allows workers to find immediate work opportunities and employers to post work listings, making it easier to hire and get hired for short-term jobs."
+  },
+  {
+    "question": "How do I post a job?",
+    "answer": "As an employer, you can post a work listing by navigating to the 'Post Work' section after logging in. Fill in the details of the task or work required, including location, duration, and any other relevant information, and submit the form to create a new work listing."
+  },
+  {
+    "question": "How can I search for work?",
+    "answer": "Workers can search for available jobs by location, type of work, and duration using the search bar on the homepage or the dedicated job search page. Filter options help you find daily or weekly wage work opportunities that match your skills."
+  },
+  {
+    "question": "How do I apply for a job?",
+    "answer": "To apply for a job, click on the work listing and follow the application instructions provided. You may need to enter additional information such as your experience, skills, or availability."
+  },
+  {
+    "question": "Can I save jobs to apply later?",
+    "answer": "Yes, you can save work listings by clicking the 'Save Work' button on the job listing. Saved jobs can be accessed from your profile under the 'Saved Jobs' section for easy access later."
+  },
+  {
+    "question": "How do I track my job applications?",
+    "answer": "Workers can track the status of their job applications from the 'Applications' section in their profile. This section provides updates on whether the employer has accepted or rejected the application, as well as the status of the work listing."
+  }
+]
